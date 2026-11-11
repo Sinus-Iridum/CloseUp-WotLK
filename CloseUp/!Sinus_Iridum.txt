@@ -1,0 +1,15 @@
+CloseUp for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/CloseUp-WotLK
+
+v1.00.001
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.00.000
+- Fixed detection of the Wrath Auction House preview model and reset button.
+
+v8.0.001
+- Release details unavailable.
+

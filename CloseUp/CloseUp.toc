@@ -1,0 +1,21 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/CloseUp-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: CloseUp
+## Notes: Adds model viewing flexibility
+## Author: TotalPackage
+## Version: 8.0.001
+## X-Category: Interface Enhancements
+## SavedVariables: CU_HideBG
+## X-Fork-Version: 1.00.001
+## X-CloseUpBuild: WotLK 3.3.5a v1.00.001
+## X-Original-Author: TotalPackage
+## X-Original-Version: 8.0.001
+## X-Original-Interface: 80000
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+
+## LoadManagers: AddonLoader
+## X-LoadOn-Always: delayed
+
+core.lua
